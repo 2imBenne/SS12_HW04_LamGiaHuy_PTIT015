@@ -1,0 +1,14 @@
+Bạn hãy đóng vai là một chuyên gia QA/QC và lập trình viên Java. 
+Dựa vào API Đăng ký tài khoản với các trường dữ liệu đầu vào bao gồm: fullName, email, phone, citizenId, hãy giúp tôi thực hiện 3 yêu cầu sau:
+
+1. Sinh Test Case: 
+Phân tích các trường dữ liệu (fullName, email, phone, citizenId) và sinh một danh sách Test Case dưới dạng bảng Markdown. Bảng cần bao gồm đầy đủ các loại test case:
+- Positive Test Case: Các trường hợp dữ liệu hợp lệ.
+- Negative Test Case: Các trường hợp lỗi (ví dụ: để trống, sai định dạng, email/phone/citizenId đã tồn tại, chứa ký tự đặc biệt không hợp lệ...).
+- Boundary Test Case: Các trường hợp biên (ví dụ: tên quá dài hoặc quá ngắn, độ dài số điện thoại, độ dài CCCD).
+
+2. Sinh Dữ liệu kiểm thử (Mock Data): 
+Sinh ra 50 dòng dữ liệu giả lập dưới định dạng CSV chứa thông tin khách hàng ngẫu nhiên. Yêu cầu dữ liệu phải tuân thủ chuẩn Việt Nam (tên tiếng Việt, đầu số điện thoại di động Việt Nam hợp lệ, CCCD đúng 12 số). Cấu trúc cột gồm: fullName, email, phone, citizenId.
+
+3. Sinh mã Unit Test: 
+Dựa trên code Service và Controller giả định của chức năng Đăng ký tài khoản (viết bằng Spring Boot), hãy viết các class JUnit Test bằng Java (sử dụng JUnit 5 và Mockito). Viết code kiểm thử cho cả các trường hợp thành công (luồng chuẩn) và thất bại (validate lỗi, trùng lặp dữ liệu) của luồng Đăng ký tài khoản.
